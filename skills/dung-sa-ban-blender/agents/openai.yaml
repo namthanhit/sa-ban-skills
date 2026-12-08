@@ -1,0 +1,14 @@
+interface:
+  display_name: Dựng sa bàn Blender
+  short_description: Dựng sa bàn lịch sử từ ảnh và kiểm cảnh trên web
+  default_prompt: Dùng $dung-sa-ban-blender để dựng địa điểm từ ảnh, lưu cảnh Blender
+    và kiểm đầu ra theo brief.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

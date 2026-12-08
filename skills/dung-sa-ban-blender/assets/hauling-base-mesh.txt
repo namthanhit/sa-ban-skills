@@ -1,0 +1,13 @@
+Base Mesh Male by itsmeo0o15942 (superbatpool), BlendSwap.
+Original download ID 84661. The current listing uses ID 17655.
+https://blendswap.com/blend/17655
+
+The original listing credits the hand mesh to BlendSwap #7178.
+https://www.blendswap.com/blends/view/7178
+
+The license accompanying Newbasemesh.blend identifies Creative Commons
+Attribution 3.0 and marks this asset as Fan Art for non-commercial use.
+https://creativecommons.org/licenses/by/3.0/
+
+The January 1954 hauling scene adapts the topology and rig for posed figures.
+The uniforms, terrain patch and artillery exterior were modeled for the scene.
