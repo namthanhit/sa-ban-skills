@@ -9,7 +9,7 @@ Yêu cầu Node.js từ 22.20, Git và quyền đọc repo này trên GitHub. V�
 Mở terminal tại thư mục gốc của project muốn dùng skill rồi chạy:
 
 ```bash
-npx skills add namthanhit/sa-ban-skills --skill dung-sa-ban-blender -a codex -y
+npx skills add namthanhit/sa-ban-skills --skill dung-sa-ban-blender
 ```
 
 Mở Codex trong project đó. Gọi `$dung-sa-ban-blender` trong prompt. Cài đặt theo project nên mỗi project có thể dùng phiên bản riêng. Chạy lại lệnh cài khi cần lấy bản mới.
